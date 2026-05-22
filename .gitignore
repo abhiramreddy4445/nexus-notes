@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Server
+server/node_modules
+server/.env
+server/users.json
+server/dist
